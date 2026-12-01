@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three restaurants I like in Davis</title>
+  <style>
+    body { margin: 0; background: #faf8f2; color: #243e33; font-family: Georgia, serif; }
+    main { max-width: 800px; margin: 40px auto; padding: 0 16px; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); font-weight: normal; margin-bottom: 12px; }
+    p { font: 1rem/1.6 Arial, sans-serif; }
+    .map-frame { overflow-x: auto; outline: 1px solid #c4cabb; }
+    iframe { display: block; border: 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Three restaurants I like in Davis</h1>
+    <p>Click a pin to see the restaurant’s name and address.</p>
+    <div class="map-frame">
+      <iframe src="map.html" width="800" height="600" title="Three restaurants in downtown Davis"></iframe>
+    </div>
+  </main>
+</body>
+</html>
