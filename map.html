@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_61109a42c9cd24e49d6e15f28b27a160 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_61109a42c9cd24e49d6e15f28b27a160" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_61109a42c9cd24e49d6e15f28b27a160 = L.map(
+                "map_61109a42c9cd24e49d6e15f28b27a160",
+                {
+                    center: [38.5434, -121.7413],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 17,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_636dc23ae6fa5b37111a9285fe730591 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_636dc23ae6fa5b37111a9285fe730591.addTo(map_61109a42c9cd24e49d6e15f28b27a160);
+        
+    
+            var marker_700d6cff9bd12bcdda161c5389b4b37f = L.marker(
+                [38.54369, -121.739593],
+                {
+  "alt": "Tasty Pot",
+}
+            ).addTo(map_61109a42c9cd24e49d6e15f28b27a160);
+        
+    
+        var popup_2c30c2b7bb4a9d7f8d2cb2500c2fe20e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8a8a27166a5ff411459561d87958b45 = $(`<div id="html_e8a8a27166a5ff411459561d87958b45" style="width: 100.0%; height: 100.0%;">Tasty Pot<br>707 2nd St</div>`)[0];
+                popup_2c30c2b7bb4a9d7f8d2cb2500c2fe20e.setContent(html_e8a8a27166a5ff411459561d87958b45);
+            
+        
+
+        marker_700d6cff9bd12bcdda161c5389b4b37f.bindPopup(popup_2c30c2b7bb4a9d7f8d2cb2500c2fe20e)
+        ;
+
+        
+    
+    
+            marker_700d6cff9bd12bcdda161c5389b4b37f.bindTooltip(
+                `<div>
+                     Tasty Pot
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_1bc46680d67ef7b61dc8899ab41bdd5b = L.marker(
+                [38.544345, -121.739981],
+                {
+  "alt": "Fukumi Ramen - Davis",
+}
+            ).addTo(map_61109a42c9cd24e49d6e15f28b27a160);
+        
+    
+        var popup_5be6b31efac29eaa86cc567df3008542 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33ba6c80cbd342eb903b4ba46c1f1450 = $(`<div id="html_33ba6c80cbd342eb903b4ba46c1f1450" style="width: 100.0%; height: 100.0%;">Fukumi Ramen - Davis<br>226 F St</div>`)[0];
+                popup_5be6b31efac29eaa86cc567df3008542.setContent(html_33ba6c80cbd342eb903b4ba46c1f1450);
+            
+        
+
+        marker_1bc46680d67ef7b61dc8899ab41bdd5b.bindPopup(popup_5be6b31efac29eaa86cc567df3008542)
+        ;
+
+        
+    
+    
+            marker_1bc46680d67ef7b61dc8899ab41bdd5b.bindTooltip(
+                `<div>
+                     Fukumi Ramen - Davis
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var marker_f808e34303ebb46add7a12656853ba37 = L.marker(
+                [38.543943, -121.74389],
+                {
+  "alt": "Crepeville",
+}
+            ).addTo(map_61109a42c9cd24e49d6e15f28b27a160);
+        
+    
+        var popup_046bcd332e6cbc23afde8612760b3f04 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_65e85eac54bc3e48ecb64e6d6f11dbab = $(`<div id="html_65e85eac54bc3e48ecb64e6d6f11dbab" style="width: 100.0%; height: 100.0%;">Crepeville<br>330 3rd St</div>`)[0];
+                popup_046bcd332e6cbc23afde8612760b3f04.setContent(html_65e85eac54bc3e48ecb64e6d6f11dbab);
+            
+        
+
+        marker_f808e34303ebb46add7a12656853ba37.bindPopup(popup_046bcd332e6cbc23afde8612760b3f04)
+        ;
+
+        
+    
+    
+            marker_f808e34303ebb46add7a12656853ba37.bindTooltip(
+                `<div>
+                     Crepeville
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+</script>
+</html>
