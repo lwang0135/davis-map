@@ -1,0 +1,42 @@
+name: Build restaurant map
+on:
+  push:
+    paths:
+      - '.github/workflows/build-map.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install folium==0.20.0
+      - name: Generate map.html
+        shell: python
+        run: |
+          import folium
+
+          fig = folium.Figure(width=800, height=600)
+          m = folium.Map(location=[38.5434, -121.7413], zoom_start=17)
+          fig.add_child(m)
+
+          restaurants = [
+              ('Tasty Pot', '707 2nd St', [38.543690, -121.739593]),
+              ('Fukumi Ramen - Davis', '226 F St', [38.544345, -121.739981]),
+              ('Crepeville', '330 3rd St', [38.543943, -121.743890]),
+          ]
+          for name, address, coordinates in restaurants:
+              folium.Marker(coordinates, tooltip=name, popup=f'{name}<br>{address}', alt=name).add_to(m)
+
+          fig.save('map.html')
+      - name: Save generated map in the repository root
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add map.html
+          git commit -m 'Generate Davis restaurant map with Folium'
+          git push
