@@ -733,7 +733,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 </head>
 <body>
     
-    <div class="legend">Downtown Davis Â· Illustrated map</div><article hidden aria-live="polite"><button aria-label="Close recommendation">Ã—</button><h2></h2><small></small><br><small class="coordinates"></small><h3></h3><p></p></article>
+    <div class="legend">Downtown Davis · Illustrated map</div><article hidden aria-live="polite"><button aria-label="Close recommendation">×</button><h2></h2><small></small><br><small class="coordinates"></small><h3></h3><p></p></article>
     
             <div class="folium-map" id="map_09a7859e73e11b49515e2e5bf0a4f70d" ></div>
         
@@ -912,10 +912,10 @@ markers.forEach((marker, i) => {
         active.setAttribute("aria-expanded", "true");
         const place = places[i];
         card.querySelector("h2").textContent = place.name;
-        card.querySelector("small").textContent = place.address + " Â· Davis, CA";
+        card.querySelector("small").textContent = place.address + " · Davis, CA";
         const [lat, lon] = place.location;
         card.querySelector(".coordinates").textContent =
-            "Lat " + lat.toFixed(6) + "Â° Â· Lon " + lon.toFixed(6) + "Â°";
+            "Lat " + lat.toFixed(6) + "° · Lon " + lon.toFixed(6) + "°";
         card.querySelector("h3").textContent = place.dish;
         card.querySelector("p").textContent = place.why;
         card.hidden = false;
